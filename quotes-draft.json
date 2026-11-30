@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T14:18:17.128Z",
-  "baseFileSha": "9205cceef000557ccac7ddad550af9adb0846def",
+  "updatedAt": "2026-11-30T06:52:20.989Z",
+  "baseFileSha": "9f939dd0852e7255e23614b4745b093a7b2f7b5e",
   "quotes": [
     {
       "id": "q_0of8kf5",
@@ -281,6 +281,10 @@
     {
       "id": "q_zzzz001e5l",
       "text": "Now is here"
+    },
+    {
+      "id": "q_zzzz000l22",
+      "text": "It’s only now"
     }
   ]
 }
