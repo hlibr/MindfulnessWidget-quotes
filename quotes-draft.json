@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:11:47.864Z",
+  "updatedAt": "2026-12-15T16:12:49.572Z",
   "baseFileSha": "9f939dd0852e7255e23614b4745b093a7b2f7b5e",
   "quotes": [
     {
@@ -301,6 +301,10 @@
     {
       "id": "q_zzzz0004cp",
       "text": "You are now"
+    },
+    {
+      "id": "q_zzzz000342",
+      "text": "It's always now"
     }
   ]
 }
