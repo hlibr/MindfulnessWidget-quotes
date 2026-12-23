@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:25:27.062Z",
+  "updatedAt": "2026-12-23T08:02:55.445Z",
   "baseFileSha": "9f939dd0852e7255e23614b4745b093a7b2f7b5e",
   "quotes": [
     {
@@ -297,6 +297,10 @@
     {
       "id": "q_zzzz000342",
       "text": "It's always now"
+    },
+    {
+      "id": "q_zzzz0009tm",
+      "text": "You can always return to your breath"
     }
   ]
 }
